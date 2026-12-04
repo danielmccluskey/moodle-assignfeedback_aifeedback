@@ -12,7 +12,7 @@ It adds a `Generate AI guidance` action on the grading screen and returns draft 
 ## Quick Start
 
 - Requires Moodle `5.1+`.
-- Install to `mod/assign/feedback/aifeedback`.
+- Install to `public/mod/assign/feedback/aifeedback`.
 - Complete the plugin upgrade from `Site administration > Notifications`.
 - Configure at least one Moodle AI provider that supports text generation.
 - Setup guide: [AI provider setup](docs/AI_PROVIDER_SETUP.md).
