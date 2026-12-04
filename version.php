@@ -24,8 +24,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026031114;
+$plugin->version   = 2026120400;
 $plugin->requires  = 2025100600;
+$plugin->supported = [501, 503];
 $plugin->component = 'assignfeedback_aifeedback';
-$plugin->release  = '1.0.1';
+$plugin->release  = '1.0.2';
 $plugin->maturity  = MATURITY_STABLE;
