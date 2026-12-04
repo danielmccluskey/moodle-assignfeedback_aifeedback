@@ -11,7 +11,7 @@ It adds a `Generate AI guidance` action on the grading screen and returns draft 
 
 ## Quick Start
 
-- Requires Moodle `5.1+`.
+- Supports Moodle 5.1, 5.2 and 5.3.
 - Install to `public/mod/assign/feedback/aifeedback`.
 - Complete the plugin upgrade from `Site administration > Notifications`.
 - Configure at least one Moodle AI provider that supports text generation.
@@ -65,6 +65,12 @@ It asks the AI to return teacher-facing guidance with:
 
 - Supports online text and file extraction for `.docx` and `.pdf` only.
 - File conversion support depends on Moodle file conversion services for the site.
+
+## Branches
+
+Develop on `main`. The release branches are `MOODLE_501_STABLE` (5.1),
+`MOODLE_502_STABLE` (5.2) and `MOODLE_503_STABLE` (5.3). Version tags identify
+published plugin releases.
 
 ## Support
 
